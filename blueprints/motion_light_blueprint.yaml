@@ -4,10 +4,10 @@ blueprint:
     A simple blueprint that turns on a light or switch when motion is detected and turns it off when motion stops. This file is updated frequently to simulate new releases.
 
     Changelog:
-    - Phase 3/4: Changed device_class to motion
+    - Phase 4/4: Safe update (device_class: motion)
       device_class: motion
-      update_id: 22418dc8-d462-4192-88dd-54eceaa01d65
-      updated: 2026-12-07 05:06 UTC
+      update_id: ff7bdf95-2d13-424f-807c-4964c1460573
+      updated: 2026-12-08 08:58 UTC
   author: luuquangvu
   domain: automation
   source_url: https://github.com/luuquangvu/demo-blueprints/blob/main/blueprints/motion_light_blueprint.yaml
@@ -34,8 +34,8 @@ blueprint:
 mode: single
 max_exceeded: silent
 variables:
-  update_id: 22418dc8-d462-4192-88dd-54eceaa01d65
-  last_updated: "2026-12-07 05:06 UTC"
+  update_id: ff7bdf95-2d13-424f-807c-4964c1460573
+  last_updated: "2026-12-08 08:58 UTC"
 
 triggers:
   - trigger: state
